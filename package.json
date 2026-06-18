@@ -1,0 +1,27 @@
+{
+  "name": "smartcart-grocery",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Smart grocery cart with tiered AI recommendations and a stacked discount engine.",
+  "scripts": {
+    "dev": "npm run build && vite preview --host 127.0.0.1 --port 5173 --open",
+    "build": "node build.mjs",
+    "preview": "vite preview --host 127.0.0.1 --port 4173",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "dependencies": {
+    "lucide-react": "^0.383.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.1",
+    "autoprefixer": "^10.4.19",
+    "postcss": "^8.4.38",
+    "tailwindcss": "^3.4.4",
+    "vite": "^5.3.1",
+    "vitest": "^1.6.0"
+  }
+}
